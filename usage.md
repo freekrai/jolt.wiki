@@ -1,4 +1,4 @@
-# Docs
+# Usage
 
 <div style="border:2px solid #EFEFEF; background:yellow;padding:10px;margin:10px;">Docs are a little sparse at this point in time, we are working on a new site right now and Docs will be updated then. :)</div>
 
