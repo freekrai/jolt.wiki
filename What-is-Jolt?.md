@@ -10,7 +10,7 @@ Jolt is a PHP micro framework that helps you quickly write simple yet powerful w
     $app->listen();
     ?>
 
-<div align="center">[Install Now](/wiki/install)</div>
+[Install Now](/wiki/install)
 
 ## FEATURES
 
@@ -35,7 +35,7 @@ PHP 5.3.0 or newer
 
 ## How I can use it?
 
-Follow the [Install instructions](/web/20150320224620/http://joltframework.com/install).
+Follow the [Install instructions](/wiki/install).
 
 More documentation is coming soon, along with a few handy tutorials. :)
 
@@ -52,5 +52,3 @@ Years ago, when I first started my software development career, there was a coff
 *   Poured over ice.
 
 This served as my wake up for many years, and continues to be a regular drink I get in the morning before some heavy coding.
-
-</article>
