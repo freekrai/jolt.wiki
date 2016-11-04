@@ -10,7 +10,7 @@ Jolt is a PHP micro framework that helps you quickly write simple yet powerful w
     $app->listen();
     ?>
 
-[Install Now](/wiki/install)
+[Install Now](https://github.com/freekrai/jolt/wiki/install)
 
 ## FEATURES
 
@@ -35,7 +35,7 @@ PHP 5.3.0 or newer
 
 ## How I can use it?
 
-Follow the [Install instructions](/wiki/install).
+Follow the [Install instructions](https://github.com/freekrai/jolt/wiki/install).
 
 More documentation is coming soon, along with a few handy tutorials. :)
 
