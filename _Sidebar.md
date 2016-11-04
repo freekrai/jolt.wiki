@@ -1,4 +1,4 @@
-### Who's responsible for "Jolt"
+#### Who's responsible for "Jolt"
 
 I'm [Roger Stringer](http://rogerstringer.com/). I am a father, writer, developer, DevOps Engineer, chef, entrepreneur and lover of movies, music and books. Founder of [Flybase](http://theinterviewr.com/).
 
