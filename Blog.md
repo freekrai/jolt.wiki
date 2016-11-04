@@ -1,3 +1,5 @@
+This page is kind of a blog, but more a collection of random posts about Jolt.
+
 ## Introducing Route Groups
 #### Released at **September 12,2014**
 
